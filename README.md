@@ -576,3 +576,18 @@ MIT
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for details on how to contribute to this plugin.
+
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Need more features? Full-suite Capgo plugins
+
+This plugin is a focused, lightweight package. If you need a broader native feature set in one plugin:
+
+- [`@capgo/capacitor-bluetooth-low-energy`](https://github.com/Cap-go/capacitor-bluetooth-low-energy) ([docs](https://capgo.app/docs/plugins/bluetooth-low-energy/)) — Need more than Bluetooth Low Energy beacon scanning, proximity detection, and advertising? `@capgo/capacitor-bluetooth-low-energy` includes this plus Full arbitrary BLE GATT device connections, characteristic/descriptor reads & writes, bonding, custom GATT server services, and Web Bluetooth shim.
+
+### Complementary Capgo plugins
+
+- [`@capgo/capacitor-uwb`](https://github.com/Cap-go/capacitor-uwb) ([docs](https://capgo.app/docs/plugins/uwb/)) — Use `capacitor-ibeacon` for coarse room/zone BLE beacon proximity or `capacitor-uwb` for centimeter-accurate peer distance & direction ranging.
+
+<!-- capgo-related-plugins:end -->
