@@ -1,6 +1,8 @@
-# capacitor-ibeacon
+# Capacitor iBeacon Plugin: BLE Beacon Monitoring and Ranging
 
-Detect nearby iBeacons from your Capacitor app: monitor regions in the background, range beacons for distance and, on iOS, advertise the device as a beacon. Built for retail, venues and indoor proximity.
+<a id="capacitor-ibeacon"></a>
+
+Detect nearby iBeacons from your Capacitor app: monitor regions in the background, range beacons for distance and, on iOS, advertise the device as a beacon. Built for retail, venues and indoor proximity. The npm package is `@capgo/capacitor-ibeacon`: a Capacitor iBeacon plugin for proximity detection with BLE beacon support on iOS (Core Location) and Android (AltBeacon library); web is unavailable, and it works as an Ionic iBeacon plugin or in plain Capacitor projects.
 
 <a href="https://capgo.app/?ref=plugin_ibeacon"><img src="https://capgo.app/readme-banner.svg?repo=Cap-go/capacitor-ibeacon" alt="Capgo - Build Capacitor apps with AI, ship updates instantly" /></a>
 
@@ -39,9 +41,13 @@ We build, improve and fix our plugins with heavy use of AI, so issues usually ge
 
 ## Documentation
 
-The most complete doc is available here: https://capgo.app/docs/plugins/ibeacon/
+Read the full [Capacitor iBeacon plugin documentation](https://capgo.app/docs/plugins/ibeacon/) and [getting started guide](https://capgo.app/docs/plugins/ibeacon/getting-started/) on the Capgo docs.
 
-## Compatibility
+## Capacitor version compatibility
+
+<a id="compatibility"></a>
+
+On Capacitor 8? See [Migrating from v8 to v9](#migrating-from-v8-to-v9).
 
 | Plugin version | Capacitor compatibility | Maintained |
 | -------------- | ----------------------- | ---------- |
@@ -53,20 +59,9 @@ The most complete doc is available here: https://capgo.app/docs/plugins/ibeacon/
 
 > **Note:** The major version of this plugin follows the major version of Capacitor. Use the version that matches your Capacitor installation (e.g., plugin v9 for Capacitor 9). Only the latest major version is actively maintained.
 
-## Migrating from v8 to v9
+## Install the Capacitor iBeacon plugin
 
-v9 of `@capgo/capacitor-ibeacon` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
-
-```bash
-npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-ibeacon@^9.0.0
-npx cap sync
-```
-
-Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
-
-No plugin API was removed: the JavaScript API of v9 is the same as v8.
-
-## Install
+<a id="install"></a>
 
 You can use our AI-Assisted Setup to install the plugin. Add the Capgo skills to your AI tool using the following command:
 
@@ -153,7 +148,24 @@ The plugin automatically includes all required permissions and dependencies. No 
 
 **Important:** You still need to request permissions at runtime using the plugin's authorization methods (see API section below).
 
-## API
+## Migrating from v8 to v9
+
+<a id="migrating-from-v8-to-v9"></a>
+
+v9 of `@capgo/capacitor-ibeacon` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
+
+```bash
+npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-ibeacon@^9.0.0
+npx cap sync
+```
+
+Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
+
+No plugin API was removed: the JavaScript API of v9 is the same as v8.
+
+## Capacitor iBeacon plugin API
+
+<a id="api"></a>
 
 All methods are available through the `CapacitorIbeacon` object:
 
